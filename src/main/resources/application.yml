@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: deploment_demo
+
+userprofile:
+  name: chinmay
+  age: 25
+  gender: male

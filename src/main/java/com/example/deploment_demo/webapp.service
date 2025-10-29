@@ -1,0 +1,27 @@
+[Unit]
+Description=My Webapp Java REST Service
+After=network.target
+# StartLimitInterval=19
+StartLimitBurst=2
+
+[Service]
+User=runservice
+
+# DynamicUser=yes
+
+SyslogLevel=debug
+
+# StateDirectory=/home/ubuntu/workspace/data
+
+WorkingDirectory=/home/ubuntu/workspace
+
+Type=simple
+
+ExecStart=/bin/bash ./runservice.sh
+
+Restart=on-failure
+
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
