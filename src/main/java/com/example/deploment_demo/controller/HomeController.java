@@ -17,7 +17,7 @@ public class HomeController {
   @GetMapping("/user")
   public UserResponse getUserProfile() {
     UserResponse profile = new UserResponse();
-    profile.setName(userProfile.getName());
+    profile.setName(userProfile.getName() + " is my name");
     profile.setAge(userProfile.getAge());
     profile.setGender(userProfile.getGender());
     return profile;
